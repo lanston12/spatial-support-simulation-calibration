@@ -1,0 +1,13 @@
+display,stable_tex_label,vector_asset,figure_type,reproduction_program,frozen_inputs_or_construction
+1,fig:01,fig01_framework.pdf,explanatory,Publication/draw_schematics.py,"Endpoint construction and service-loss decomposition; known-release reference, shared-history reference and evaluated policy"
+2,fig:support-timing,fig02_support_timing.pdf,explanatory,Publication/draw_schematics.py,"Fixed support decomposition and task clock; schematic segment lengths"
+3,fig:02,fig03_release_endpoints.pdf,numerical,Publication/render_illustrated.py,"Publication/render_figure2.py; fig02_endpoint_slice.csv, nominal_reference.csv, nominal_optimal_witness.csv, reserve_margin.csv"
+4,fig:history-decisions,fig04_information_histories.pdf,explanatory,Publication/draw_schematics.py,"Nominal four recovery events; categorical history lanes and shared unrecovered endpoint states"
+5,fig:progress-physics,fig05_progress_constraints.pdf,explanatory,Publication/draw_schematics.py,"Terminal geometry, world projection and body-forward travel; exact-path friction circle"
+6,fig:03,fig06_target_regions.pdf,numerical,Publication/draw_numeric_figures.py,Final_Results/Frozen_R4_2/phase_four_regions.csv
+7,fig:04,fig07_similarity.pdf,numerical,Publication/draw_numeric_figures.py,"Final_Results/Frozen_R4_2: dimensionless_similarity.csv, dimensionless_inverse.csv, matched_twins_r4.csv"
+8,fig:05,fig08_causal_reference.pdf,numerical,Publication/render_illustrated.py,"Frozen build_figures.causal; continuous_causal_witness.csv, continuous_causal_endpoints.csv, causal_by_release.csv, R5_information_value_full.csv"
+9,fig:06,fig09_information_value.pdf,numerical,Publication/draw_numeric_figures.py,"R5_information_value_full.csv, R5_information_value_peaks.csv, Final_Results/Figure_Data/fig06_PI_examples.csv"
+10,fig:07,fig10_matched_witnesses.pdf,numerical,Publication/draw_numeric_figures.py,Final_Results/Final_Tables/matched_brackets.csv
+11,fig:08,fig11_physical_comparisons.pdf,numerical,Publication/draw_physical_comparisons.py,"matched_brackets.csv, R5_lateral_constraint_bounds.csv, R5_lateral_constraint_cases.csv"
+S1,f:s1,figS01.pdf,numerical,Publication/render_illustrated.py,"Frozen build_figures.supplemental; R2_threshold_sweep.csv, R2_fixed_window_reserve_trace.csv; final independent-seed caption and panel title"

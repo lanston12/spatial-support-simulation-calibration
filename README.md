@@ -13,18 +13,14 @@ python Reproduction/reproduce.py --verify-only
 
 Verification replays the rational endpoint certificates and checks the recorded traces. The summary in Final_Results/Final_Tables/verification_summary.json covers 834 support–prior cases at 278 supports, 37 frozen checks, 48 matched vehicle simulations and 16 curvature/adhesion runs. Five of the latter pass the sampled criteria and eleven fail. Both outcomes are present.
 
-## Reproduce the numerical calculations and figures
+## Illustrated edition
 
-The original entry point and its frozen input manifest are included byte for byte. Running it without arguments regenerates the numerical results from the supplied inputs. For the final presentation of Figures 2 and 8, the additional scripts read the archived CSVs directly.
+Version 1.1.0 adds the editable figure sources, the six-setting table generator and one previously archived example-trajectory CSV. All scientific files supplied in version 1.0.0 retain their original bytes. The original release is available at [v1.0.0](https://github.com/lanston12/spatial-support-simulation-calibration/releases/tag/v1.0.0).
+
+To redraw the eleven main figures and the supplemental figure and regenerate the six-setting table from frozen files, run the following command from the root.
 
 ~~~text
-python Reproduction/reproduce.py
-python Publication/render_figure2.py
-python Publication/render_figure8.py
+python Publication/render_illustrated.py --output illustrated-build
 ~~~
 
-To produce just the numerical display tables from archived data, run `python Reproduction/Python/build_tables.py`. The table-building step also creates the table used in final Figure 8(a). It is included in the release so the figure can be drawn immediately. Figure output is written to the figures directory.
-
-The earlier MATLAB and Python bridge programs and their tracked input archive are required by the original frozen-input verifier. Reproduction/README_REPRODUCE.md documents those commands. The published package focuses on numerical reproduction. Manuscript source and journal correspondence are distributed separately; the original script's optional LaTeX mode belongs to the full author archive.
-
-SHA256SUMS.txt lists the released source and data file hashes. The manuscript cites release v1.0.0.
+See [the production instructions](Publication/README.md) for formats and dependencies and [the figure map](Publication/FIGURE_MAP.csv) for the inputs to each illustration. Original scientific reproduction commands and MATLAB dependencies are documented in [the archived instructions](Reproduction/README_REPRODUCE.md). Running the original entry point without the verification flag executes the underlying numerical calculations. The SHA256SUMS.txt manifest lists the released files.

@@ -1,0 +1,11 @@
+\begin{tabular}{@{}lllcll@{}}\toprule
+Setting & Road & Prescribed leader & $N$ & $(t_{0,i},D_i,H_i)$ (s, s, m) & $g_0$ (m) \\\midrule
+Straight & Straight & None & 1 & (4, 4, 30.7) & --- \\
+Curve & Recovery curve & None & 1 & (4, 4, 30.7) & --- \\
+Two vehicles & Straight & Brake pulse & 2 & (4, 4, 45) & 24 \\
+Async. A & Recovery curve & Cruise & 5 & \shortstack[l]{(4, 4, 30.7), (4.5, 2, 45)\\ (5, 6, 60), (5.5, 4, 45)} & 24 \\
+Async. B & Lane change & Cruise & 5 & \shortstack[l]{(4, 6, 60), (4.5, 4, 30.7)\\ (5, 8, 45), (5.5, 2, 30.7)} & 24 \\
+Slow leader & Straight & Sustained slow & 2 & (4, 4, 45) & 24 \\
+\midrule
+\multicolumn{6}{@{}l}{All settings: $\mu=0.8$, control period $0.10$ s, nominal integration step $0.02$ s.} \\
+\bottomrule\end{tabular}

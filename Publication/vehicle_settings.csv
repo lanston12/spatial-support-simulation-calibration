@@ -1,0 +1,13 @@
+case_id,road,total_vehicles,leader_profile,bridge_vehicle_index,onset_s,duration_s,support_m,adhesion,initial_longitudinal_spacing_m,control_s,nominal_substep_s
+L1_straight,straight,1,none,0,4,4,30.7,0.8,,0.1,0.02
+L2_curve,recovery,1,none,0,4,4,30.7,0.8,,0.1,0.02
+L3_two,straight,2,brake_pulse,1,4,4,45,0.8,24,0.1,0.02
+L4_async_A,recovery,5,cruise,1,4,4,30.7,0.8,24,0.1,0.02
+L4_async_A,recovery,5,cruise,2,4.5,2,45,0.8,24,0.1,0.02
+L4_async_A,recovery,5,cruise,3,5,6,60,0.8,24,0.1,0.02
+L4_async_A,recovery,5,cruise,4,5.5,4,45,0.8,24,0.1,0.02
+L4_async_B,lane_change,5,cruise,1,4,6,60,0.8,24,0.1,0.02
+L4_async_B,lane_change,5,cruise,2,4.5,4,30.7,0.8,24,0.1,0.02
+L4_async_B,lane_change,5,cruise,3,5,8,45,0.8,24,0.1,0.02
+L4_async_B,lane_change,5,cruise,4,5.5,2,30.7,0.8,24,0.1,0.02
+L3_sustained_lead,straight,2,sustained_slow,1,4,4,45,0.8,24,0.1,0.02
