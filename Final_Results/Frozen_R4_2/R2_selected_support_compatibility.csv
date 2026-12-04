@@ -1,0 +1,9 @@
+case,method,plant,vehicle,dual_outage_samples,end_span_m,end_changes,age_min,age_max,fixed_selected_end,scalar_ceiling_applicable
+lock_B_long,B0_PP,nonlinear,1,80,0.0,0,0.09999999999999964,8.0,1,0
+lock_B_long,B0_PP,nonlinear,2,80,0.0,0,0.09999999999999964,8.0,1,0
+lock_B_long,B0_PP,nonlinear,3,80,0.0,0,0.09999999999999964,8.0,1,0
+lock_B_long,B0_PP,nonlinear,4,80,0.0,0,0.09999999999999964,8.0,1,0
+lock_F_async,B2_MPC,nonlinear,1,30,0.0,0,0.09999999999999964,3.0,1,0
+lock_F_async,B2_MPC,nonlinear,2,30,0.0,0,0.09999999999999964,3.0,1,0
+lock_F_async,B2_MPC,nonlinear,3,30,0.0,0,0.09999999999999964,3.0,1,0
+lock_F_async,B2_MPC,nonlinear,4,30,0.0,0,0.09999999999999964,3.0,1,0

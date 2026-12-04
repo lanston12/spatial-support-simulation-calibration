@@ -1,0 +1,4 @@
+prior_id,H,information_value_lower,information_value_upper,left_sample,right_sample,largest_sample,type
+early,38.35,0.030498703847968153,0.03049871004032735,38.3,38.4,1,sampled local maximum; location not a continuous maximizer certificate
+equal,40.5,0.04783950678269709,0.0478395073211178,40.45,40.55,1,sampled local maximum; location not a continuous maximizer certificate
+late,39.35,0.044925863135386455,0.0449258632349285,39.3,39.4,1,sampled local maximum; location not a continuous maximizer certificate

@@ -1,0 +1,30 @@
+{
+  "t0_s": 4,
+  "duration_s": 4,
+  "horizon_s": 18,
+  "support_m": 45,
+  "speed_mps": 12,
+  "accel_mps2": 1.5,
+  "brake_mps2": 3,
+  "delay_s": 0.2,
+  "g": 9.81,
+  "control_s": 0.1,
+  "substep_s": 0.02,
+  "leader_gap_m": 24,
+  "initial_straight_arc_m": 36,
+  "alternating_arc_m": 36,
+  "plan_traction_fraction": 0.9,
+  "weak_curvature_per_m": 0.004,
+  "strong_curvature_per_m": 0.014,
+  "high_mu": 0.8,
+  "low_mu": 0.25,
+  "policies": [
+    "scalar_PI",
+    "reserve_late_90"
+  ],
+  "plants": [
+    "kinematic",
+    "nonlinear"
+  ],
+  "design_note": "Four factorial settings fixed before R5 execution. Identical road input and conventional 12 m PP. No subsequent selection or retuning. Two separate comparison domains: sampled axle-constrained free tracking, and a point mass constrained to the path."
+}

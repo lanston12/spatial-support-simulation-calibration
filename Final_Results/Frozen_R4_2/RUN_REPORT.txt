@@ -1,0 +1,8 @@
+R4.2 operational hotfix; original scientific parameters and tolerances retained.
+Archive: C:\Users\fjb\Downloads\SMPT_R4_Complete_Validation\R4_BRIDGE_INPUT.zip
+Resume from: C:\Users\fjb\Downloads\SMPT_R4_Complete_Validation\SMPT_R4_RESULTS\run_20261201_133904_980
+All recorded checks 37/37 pass. Bridge status: COMPLETED; continuous status: COMPLETED.
+Nominal exact P 0.812247099, four-region counts [1311 2534 179 2303].
+Lattice terms refer to SAME finite grid; continuous helper uses independent endpoint optimization and a numerical tangent-LP bound, with its own checks.
+Matched hierarchy upper bound applies to integrated body-forward q and matching assumptions, not automatically to R2 world-x progress or real vehicle safety. No experimental validation from this program.
+NUMERICAL_CHECKS_PASS

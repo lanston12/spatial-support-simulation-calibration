@@ -1,0 +1,38 @@
+check,error,tolerance,pass
+R3 nominal reference,9.89999380252016e-08,2e-06,1
+phase ceiling dominates feasible baselines,1.33181043970865e-09,1e-07,1
+witness margin 0.0 m,1.93267624126747e-12,1e-07,1
+witness margin 0.5 m,1.98951966012828e-12,1e-07,1
+witness margin 1.0 m,1.87583282240666e-12,1e-07,1
+witness margin 2.0 m,1.84741111297626e-12,1e-07,1
+witness margin 4.0 m,1.30739863379858e-12,1e-07,1
+DP value vs rollout H30.7 dt0.20,0,1e-09,1
+nested policy values H30.7 dt0.20,0,1e-08,1
+DP value vs rollout H30.7 dt0.10,0,1e-09,1
+nested policy values H30.7 dt0.10,0,1e-08,1
+DP value vs rollout H45.0 dt0.20,1.11022302462516e-16,1e-09,1
+nested policy values H45.0 dt0.20,0,1e-08,1
+DP value vs rollout H45.0 dt0.10,0,1e-09,1
+nested policy values H45.0 dt0.10,0,1e-08,1
+DP value vs rollout H60.0 dt0.20,0,1e-09,1
+nested policy values H60.0 dt0.20,1.24424692771186e-10,1e-08,1
+DP value vs rollout H60.0 dt0.10,0,1e-09,1
+nested policy values H60.0 dt0.10,1.24424692771186e-10,1e-08,1
+nested grid refinement H30.7,0,1e-08,1
+nested grid refinement H45.0,0,1e-08,1
+nested grid refinement H60.0,0,1e-08,1
+dimensionless viability equality,0,0,1
+dimensionless progress equality,1.35186084548877e-09,1e-07,1
+dimensionless inverse support equality,5.75872682873069e-13,1e-07,1
+continuous causal certificates,0,0,1
+independent continuous causal value encloses grid,0,1e-07,1
+all 48 matched runs pass physical checks,0,0,1
+all matched cases satisfy scalar model,0,0,1
+all 48 matched runs present,0,0,1
+matched admissible cases do not exceed independent ceiling,0,1e-07,1
+straight calibration witnesses present,0,0,1
+straight witness gap to exact reference,7.4758280730336e-06,0.005,1
+straight coupled geometry ceiling,0,1e-07,1
+per-vehicle scalar ceiling (bridge report),0,1e-07,1
+bridge archive audit row counts,0,0,1
+all ten figures in three formats,0,0,1

@@ -1,0 +1,10 @@
+H,prior_id,PI,NA,V_lower,V_upper,reason
+26.4,early,0.7961388888888888,0.7961388888888888,0.0,0.0,analytic_minimum_support
+26.4,equal,0.6669444444444445,0.6669444444444445,0.0,0.0,analytic_minimum_support
+26.4,late,0.5513611111111111,0.5513611111111111,0.0,0.0,analytic_minimum_support
+120.0,early,1.0,1.0,0.0,0.0,analytic_cruise
+120.0,equal,1.0,1.0,0.0,0.0,analytic_cruise
+120.0,late,1.0,1.0,0.0,0.0,analytic_cruise
+130.0,early,1.0,1.0,0.0,0.0,analytic_cruise
+130.0,equal,1.0,1.0,0.0,0.0,analytic_cruise
+130.0,late,1.0,1.0,0.0,0.0,analytic_cruise

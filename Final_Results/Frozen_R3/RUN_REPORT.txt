@@ -1,0 +1,9 @@
+SMPT R3 | SYNTHETIC_SCALAR_REFERENCE_NOT_FIELD_VALIDATION
+MATLAB 9.13.0.2049777 (R2022b)
+All additional model outputs are synthetic mathematical experiments.
+Nominal synthetic H=30.7 m, D=4.0 s, V=12.0 m/s: upper 0.812247099, late 0.753227720, immediate 0.699166667.
+Factorial: 5400 constructed rows (3620 viable); repeated ages are paired design rows, not independent samples.
+Nominal 90% required support: 42.412641 m. Matched twins P=0.812247 and 0.912037.
+R2 archive unavailable: synthetic results only. Provide original COMPLETE_SUBMISSION.zip.
+ARCHIVE_AUDIT_OK=0
+Limits: scalar straight-road, bounded speed/acceleration, fixed support, independent follower, one-time coasting delay, immediate release of constraint on reacquisition. The offline solver knows release time. No road geometry, radar coupling, tyre/steering constraints or field validation. Do not subtract the scalar ceiling from R2 progress as a causal-controller gap unless all assumptions are matched.

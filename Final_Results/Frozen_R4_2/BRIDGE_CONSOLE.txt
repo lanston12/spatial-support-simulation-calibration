@@ -1,0 +1,73 @@
+L1_straight kinematic immediate 0.699167 0.812247 1 1
+L1_straight kinematic greedy 0.753249 0.812247 1 1
+L1_straight kinematic causal_replay 0.7825 0.812247 1 1
+L1_straight kinematic offline_witness 0.81224 0.812247 1 1
+L1_straight nonlinear immediate 0.699167 0.812247 1 1
+L1_straight nonlinear greedy 0.753249 0.812247 1 1
+L1_straight nonlinear causal_replay 0.7825 0.812247 1 1
+L1_straight nonlinear offline_witness 0.81224 0.812247 1 1
+L2_curve kinematic immediate 0.699167 0.812247 1 1
+L2_curve kinematic greedy 0.753249 0.812247 1 1
+L2_curve kinematic causal_replay 0.7825 0.812247 1 1
+L2_curve kinematic offline_witness 0.81224 0.812247 1 1
+L2_curve nonlinear immediate 0.699167 0.812247 1 1
+L2_curve nonlinear greedy 0.753249 0.812247 1 1
+L2_curve nonlinear causal_replay 0.7825 0.812247 1 1
+L2_curve nonlinear offline_witness 0.81224 0.812247 1 1
+L3_two kinematic immediate 0.699167 0.912037 1 1
+L3_two kinematic greedy 0.898286 0.912037 1 1
+L3_two kinematic causal_replay 0.877361 0.912037 1 1
+L3_two kinematic offline_witness 0.912029 0.912037 1 1
+L3_two nonlinear immediate 0.699167 0.912037 1 1
+L3_two nonlinear greedy 0.898286 0.912037 1 1
+L3_two nonlinear causal_replay 0.877361 0.912037 1 1
+L3_two nonlinear offline_witness 0.912029 0.912037 1 1
+L4_async_A kinematic immediate 0.570139 0.812247 1 1
+L4_async_A kinematic greedy 0.753249 0.812247 1 1
+L4_async_A kinematic causal_replay 0.7825 0.812247 1 1
+L4_async_A kinematic offline_witness 0.81224 0.812247 1 1
+L4_async_A nonlinear immediate 0.570139 0.812247 1 1
+L4_async_A nonlinear greedy 0.753249 0.812247 1 1
+L4_async_A nonlinear causal_replay 0.7825 0.812247 1 1
+L4_async_A nonlinear offline_witness 0.81224 0.812247 1 1
+L4_async_B kinematic immediate 0.486806 0.681504 1 1
+L4_async_B kinematic greedy 0.572917 0.681504 1 1
+L4_async_B kinematic causal_replay 0.612983 0.681504 1 1
+L4_async_B kinematic offline_witness 0.681488 0.681504 1 1
+L4_async_B nonlinear immediate 0.486806 0.681504 1 1
+L4_async_B nonlinear greedy 0.572917 0.681504 1 1
+L4_async_B nonlinear causal_replay 0.612983 0.681504 1 1
+L4_async_B nonlinear offline_witness 0.681488 0.681504 1 1
+L3_sustained_lead kinematic immediate 0.677941 0.912037 1 1
+L3_sustained_lead kinematic greedy 0.709811 0.912037 1 1
+L3_sustained_lead kinematic causal_replay 0.708681 0.912037 1 1
+L3_sustained_lead kinematic offline_witness 0.709463 0.912037 1 1
+L3_sustained_lead nonlinear immediate 0.677941 0.912037 1 1
+L3_sustained_lead nonlinear greedy 0.709811 0.912037 1 1
+L3_sustained_lead nonlinear causal_replay 0.708681 0.912037 1 1
+L3_sustained_lead nonlinear offline_witness 0.709463 0.912037 1 1
+{
+  "source_hashes": {
+    "engine.py": "199631b76b1e8754f6fc03fca502ec9368cf8947654236373ad3a53e18f92346",
+    "dynamics.py": "19c0394dafc05a67ea5cb7452c7234b01a0d422c0eab868f05e6119c866e1201",
+    "physical_metrics.py": "8b71c08da3c21b9e30a39571e2cf396d66abb9d804202a1179d475b28515bfaf"
+  },
+  "archive_sha256": "1fbcf94eb6660f192309c6e6ab16b6b5d9c97c23500a97d29672eb4c46e12e8e",
+  "numpy": "2.0.0",
+  "runs": 48,
+  "scalar_admissible": 48,
+  "physical_pass": 48,
+  "max_per_vehicle_ceiling_excess": 0,
+  "archive_audit": {
+    "frozen_rows": {
+      "locked": 320,
+      "independent": 80,
+      "historical_fixed": 752
+    },
+    "saved_trace_vehicle_rows": 12,
+    "reference_outage_rows": 8,
+    "matched_fixed_window_rows": 4,
+    "paired_rows": 40
+  },
+  "note": "Matched experiments reuse original R2 plant/PP/geometry functions, impose new fixed body-distance budget, and are not original R2 controller reruns or field validation. Causal schedule replay is not optimal for coupled plant."
+}

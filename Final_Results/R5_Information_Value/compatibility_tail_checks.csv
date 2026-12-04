@@ -1,0 +1,2 @@
+duration_s,entry_speed,release_speed,min_segment_distance,max_segment_distance,spent_at_last_branch_m,required_terminal_stop_m,compatible_from_m,switch_m,cruise_sufficient_m
+2,12,8,166/9,64/3,72,32/3,910/9,104,120

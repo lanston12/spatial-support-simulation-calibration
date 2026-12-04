@@ -1,0 +1,26 @@
+Check,AbsoluteError,Tolerance,Pass
+unrestricted cruise,0,1e-09,1
+initial nonviability,0,0,1
+boundary forces immediate braking,1.11022302462516e-16,1e-08,1
+release at reaction delay,2.22044604925031e-16,1e-09,1
+quadrature_1,3.41764661015986e-09,1e-05,1
+quadrature_2,7.84410048026984e-09,1e-05,1
+quadrature_3,1.08623652295137e-08,1e-05,1
+quadrature_4,2.07542782959536e-08,1e-05,1
+quadrature_5,5.20000043024993e-08,1e-05,1
+quadrature_6,6.10568520187371e-08,1e-05,1
+independent_grid_H_29.5,3.66899999998394e-05,0.0005,1
+constructive_witness_H_29.5,0,1e-07,1
+independent_grid_H_30.7,4.85100126695892e-05,0.0005,1
+constructive_witness_H_30.7,5.6843418860808e-14,1e-07,1
+independent_grid_H_45,1.53182870832325e-08,0.0005,1
+constructive_witness_H_45,9.09494701772928e-13,1e-07,1
+independent_grid_H_60,8.35654224207172e-06,0.0005,1
+constructive_witness_H_60,1.59161572810262e-12,1e-07,1
+inverse_target_0.8,0,1e-07,1
+inverse_minimality_0.8,0,0,1
+inverse_target_0.9,0,1e-07,1
+inverse_minimality_0.9,0,0,1
+inverse_target_0.95,0,1e-07,1
+inverse_minimality_0.95,0,0,1
+monotonicity in effective support,0,1e-08,1

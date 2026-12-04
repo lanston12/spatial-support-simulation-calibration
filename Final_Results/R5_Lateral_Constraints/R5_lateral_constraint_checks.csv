@@ -1,0 +1,17 @@
+case_id,plant,policy,feasible,tire_pass,road_pass,separation_pass,stopping_pass,steering_pass,excess_if_feasible
+gentle_high,kinematic,scalar_PI,0,1,1,1,0,1,
+gentle_high,kinematic,reserve_late_90,1,1,1,1,1,1,0.0
+gentle_high,nonlinear,scalar_PI,0,1,1,1,0,1,
+gentle_high,nonlinear,reserve_late_90,1,1,1,1,1,1,0.0
+strong_high,kinematic,scalar_PI,0,1,1,1,0,1,
+strong_high,kinematic,reserve_late_90,1,1,1,1,1,1,0.0
+strong_high,nonlinear,scalar_PI,0,1,0,1,0,1,
+strong_high,nonlinear,reserve_late_90,0,1,0,1,1,1,
+gentle_low,kinematic,scalar_PI,0,0,1,1,0,1,
+gentle_low,kinematic,reserve_late_90,1,1,1,1,1,1,0.0
+gentle_low,nonlinear,scalar_PI,0,0,1,1,0,1,
+gentle_low,nonlinear,reserve_late_90,1,1,1,1,1,1,0.0
+strong_low,kinematic,scalar_PI,0,0,1,1,0,1,
+strong_low,kinematic,reserve_late_90,0,0,1,1,1,1,
+strong_low,nonlinear,scalar_PI,0,0,0,1,0,1,
+strong_low,nonlinear,reserve_late_90,0,0,0,1,1,1,

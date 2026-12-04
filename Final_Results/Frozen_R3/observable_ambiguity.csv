@@ -1,0 +1,5 @@
+available_observables,groups,mixed_groups,minimum_errors,minimum_error_fraction
+Age only,4,4,1436,0.396685082872928
+Age + dynamics + outage,520,196,448,0.123756906077348
+Support only,10,10,1384,0.38232044198895
+Support + dynamics + outage,905,0,0,0

@@ -1,0 +1,2 @@
+H_m,V_mps,outage_s,delay_s,amax_mps2,brake_mps2,P_upper,P_late,P_immediate,terminal_speed_mps,distance_at_release_m
+30.7,12,4,0.2,1.5,3,0.812247098999938,0.753227719907407,0.699166666666667,4.19089863195704,27.7727281094434

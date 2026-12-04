@@ -1,0 +1,2 @@
+Core files copied from C:\Users\fjb\Downloads\SMPT_R4_Complete_Validation\SMPT_R4_RESULTS\run_20261201_133904_980
+The original MATLAB core was not recalculated during this repair. No helper results were copied.

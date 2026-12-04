@@ -1,0 +1,18 @@
+{
+  "original_archive_sha256": "643315edd35ee4760c8f1956626d8f5d0a58a70fc42df3f02615d89e532bd433",
+  "members": {
+    "SMPT_RECONSTRUCTION/reproduction/R2_REPRO_LIGHT.zip": {
+      "sha256": "34f8e874c924afd5c32e916cde06594026ac44a94ed5130b1f6ca4922a9f9797",
+      "bytes": 5762099
+    },
+    "SMPT_RECONSTRUCTION/reproduction/figure_inputs/lock_B_long_references.csv": {
+      "sha256": "6a26d629a9e403215fa06e3e51302f4a24cf890028aafb6c0a2218faa4746ec4",
+      "bytes": 98453
+    },
+    "SMPT_RECONSTRUCTION/reproduction/figure_inputs/lock_F_async_references.csv": {
+      "sha256": "c361168525a189c25f4a3c966d76fbf3d3707bfd50ec2654a8d3bc8d30582447",
+      "bytes": 95374
+    }
+  },
+  "description": "Lossless subset of original COMPLETE_SUBMISSION.zip. Original member names and bytes unchanged. Contains all inputs consumed by R4 bridge. Not a replacement for complete submission archive."
+}

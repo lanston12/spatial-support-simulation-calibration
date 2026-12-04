@@ -1,0 +1,5 @@
+case,method,plant,vehicle,H_world_proxy_m,initial_body_reserve_m,min_body_reserve_m,negative_sample_count,fixed_body_proxy_pass,scalar_ceiling_applicable
+lock_B_long,B0_PP,nonlinear,1,29.500699383564967,5.500911041148289,-7.698114251790219,76,0,0
+lock_B_long,B0_PP,nonlinear,2,29.225449250721894,5.235974023621409,-7.70656464459195,76,0,0
+lock_B_long,B0_PP,nonlinear,3,29.777220136948046,5.80080789027927,-7.702354099676903,76,0,0
+lock_B_long,B0_PP,nonlinear,4,29.50018950065191,5.507129917989218,-7.693892185800659,76,0,0
